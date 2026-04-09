@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "target": "ESNext", // 컴파일 결과 생성되는 자바스크립트 버전
+    "module": "ESNext",
+    "outDir": "dist", // 컴파일 결과 생셩될 자바스크립트 파일 위치
+    "strict": false, // 엄격한 타입 검사
+    "moduleDetection": "force", // 타입스크립트가 각각의 파일을 어떤 모듈로 감지할지 결정
+  },
+  "include": ["src"]   // src 경로 아래 모든 파일을 한번에 컴파일
+}
+
+
+
+/*
+moduleDetection : force 설정
+기본적으로 모든 타입스크립트 파일은 전역 모듈로 취급 받기 때문에
+각각의 개별 파일에 같은 변수명 쓰면 에러 남
+따라서 각각의 개별 모듈로 취급해주기 위해 export 같은 모듈 시스템 키워드 넣어줌
+module 설정에 따라 달라짐
+*/
